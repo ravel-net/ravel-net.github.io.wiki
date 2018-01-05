@@ -22,6 +22,18 @@
 
 [Gupta, Arpit, et al. "Sdx: A software defined internet exchange." ACM SIGCOMM Computer Communication Review 44.4 (2015): 551-562.](https://smartech.gatech.edu/bitstream/handle/1853/49629/GT-CS-13-06.pdf)
 
+[Prakash, Chaithan, et al. "Pga: Using graphs to express and automatically reconcile network policies." ACM SIGCOMM Computer Communication Review 45.4 (2015): 29-42.](https://pdfs.semanticscholar.org/9454/6cd187a5818811f6efec14c1360ad41cdd9d.pdf)
+
+[Lopes, Nuno P., et al. "Checking Beliefs in Dynamic Networks." NSDI. 2015.](https://www.usenix.org/system/files/conference/nsdi15/nsdi15-paper-lopes.pdf)
+
+[Kim, Hyojoon, et al. "Kinetic: Verifiable Dynamic Network Control." NSDI. 2015.](http://enigma.usenix.org/sites/default/files/nsdi15_full_proceedings_interior.pdf#page=67)
+
+[Jin, Xin, et al. "CoVisor: A Compositional Hypervisor for Software-Defined Networks." NSDI. Vol. 15. 2015.](https://enigma.usenix.org/sites/default/files/nsdi15_full_proceedings_interior.pdf#page=95)
+
+[Anderson, Carolyn Jane, et al. "NetKAT: Semantic foundations for networks." ACM SIGPLAN Notices. Vol. 49. No. 1. ACM, 2014.](https://ecommons.cornell.edu/bitstream/handle/1813/34445/netkat-tech-report.pdf%3Bjsessionid%3D1A0A174EF4C63F0F42D015A1AF50C1B2?sequence%3D2)
+
+[Berde, Pankaj, et al. "ONOS: towards an open, distributed SDN OS." Proceedings of the third workshop on Hot topics in software defined networking. ACM, 2014.](http://www-cs-students.stanford.edu/~rlantz/papers/onos-hotsdn.pdf)
+
 [Reich, Joshua, et al. "Modular sdn programming with pyretic." Technical Reprot of USENIX (2013).](https://www.usenix.org/system/files/login/articles/09_reich-online.pdf)
 
 [Monsanto, Christopher, et al. "Composing Software Defined Networks." NSDI. Vol. 13. 2013.](https://www.usenix.org/system/files/tech-schedule/nsdi13-proceedings.pdf#page=10)
